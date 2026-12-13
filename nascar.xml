@@ -1,12 +1,12 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
     <atom:link href="https://markkarpw-beep.github.io/nascar-rss/nascar.xml" rel="self" type="application/rss+xml" />
     <title>NASCAR on X</title>
     <link>https://x.com/search?q=NASCAR</link>
     <description>NASCAR news, updates and commentary from X: Bob Pockrass, official series and team accounts, key reporters, and Ty Gibbs / Chase Briscoe news. Filtered for Dakboard.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:28:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:19:25 GMT</lastBuildDate>
     <ttl>30</ttl>
     <item>
       <title>@tonyturnerlaw: Former NASCAR Team Puts Years of Racing History Up for Sale via @heavyonsports</title>
@@ -15,18 +15,16 @@
       <pubDate>Sun, 13 Dec 2026 04:24:37 GMT</pubDate>
       <dc:creator>@tonyturnerlaw</dc:creator>
       <category>NASCAR news</category>
-      <description>Former NASCAR Team Puts Years of Racing History Up for Sale https://heavy.com/sports/nascar/chip-ganassi-racing-garage-sale/ via @heavyonsports&lt;br/&gt;&lt;a href="https://x.com/tonyturnerlaw/status/2131968508242149807"&gt;View on X&lt;/a&gt;</description>
+      <description>Former NASCAR Team Puts Years of Racing History Up for Sale via @heavyonsports</description>
     </item>
     <item>
-      <title>@ExpressUSSport: Dale Earnhardt Jr. open to trying sprint car racing after Chase Briscoe conversation https://www.the-express.com/sport/motorsport/221397/dal</title>
+      <title>@ExpressUSSport: Dale Earnhardt Jr. open to trying sprint car racing after Chase Briscoe conversation</title>
       <link>https://x.com/ExpressUSSport/status/2131958599366889693</link>
       <guid isPermaLink="true">https://x.com/ExpressUSSport/status/2131958599366889693</guid>
       <pubDate>Sun, 13 Dec 2026 03:45:14 GMT</pubDate>
       <dc:creator>@ExpressUSSport</dc:creator>
       <category>NASCAR news</category>
-      <description>Dale Earnhardt Jr. open to trying sprint car racing after Chase Briscoe conversation
-
-https://www.the-express.com/sport/motorsport/221397/dale-earnhardt-jr-nascar-chase-briscoe&lt;br/&gt;&lt;a href="https://x.com/ExpressUSSport/status/2131958599366889693"&gt;View on X&lt;/a&gt;</description>
+      <description>Dale Earnhardt Jr. open to trying sprint car racing after Chase Briscoe conversation</description>
     </item>
     <item>
       <title>@ItsBristolBaby: Only 63 days until NASCAR Season starts.... but who's counting 😅</title>
@@ -35,7 +33,7 @@ https://www.the-express.com/sport/motorsport/221397/dale-earnhardt-jr-nascar-cha
       <pubDate>Sun, 13 Dec 2026 01:51:05 GMT</pubDate>
       <dc:creator>@ItsBristolBaby</dc:creator>
       <category>NASCAR news</category>
-      <description>Only 63 days until NASCAR Season starts.... but who's counting 😅&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZYi6_bXAAAr3jX.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/ItsBristolBaby/status/2131929873891389935"&gt;View on X&lt;/a&gt;</description>
+      <description>Only 63 days until NASCAR Season starts.... but who's counting 😅&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZYi6_bXAAAr3jX.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@HappyHourRacin: Carson Hocevar to JR Motorsports' No. 9 for two 2027 O'Reilly races, starting at Daytona…</title>
@@ -44,7 +42,7 @@ https://www.the-express.com/sport/motorsport/221397/dale-earnhardt-jr-nascar-cha
       <pubDate>Sun, 13 Dec 2026 01:15:25 GMT</pubDate>
       <dc:creator>@HappyHourRacin</dc:creator>
       <category>NASCAR news</category>
-      <description>Carson Hocevar to JR Motorsports' No. 9 for two 2027 O'Reilly races, starting at Daytona. Ross Chastain and SVG run that car too. Which one brings it home clean? #NASCAR #CarsonHocevar Image: Spire Motorsports / JRM&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZYawK3XgAAJhce.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/HappyHourRacin/status/2131920894574379290"&gt;View on X&lt;/a&gt;</description>
+      <description>Carson Hocevar to JR Motorsports' No. 9 for two 2027 O'Reilly races, starting at Daytona. Ross Chastain and SVG run that car too. Which one brings it home clean? #NASCAR #CarsonHocevar Image: Spire Motorsports / JRM&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZYawK3XgAAJhce.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@RACERHQ: Carson Hocevar will be among a cast of drivers to share time in the No. 9 Chevrolet for…</title>
@@ -53,7 +51,7 @@ https://www.the-express.com/sport/motorsport/221397/dale-earnhardt-jr-nascar-cha
       <pubDate>Sun, 13 Dec 2026 00:31:51 GMT</pubDate>
       <dc:creator>@RACERHQ</dc:creator>
       <category>NASCAR news</category>
-      <description>Carson Hocevar will be among a cast of drivers to share time in the No. 9 Chevrolet for JR Motorsports in the NASCAR O'Reilly Auto Parts Series next season.&lt;br/&gt;&lt;br/&gt;https://racer.com/2026/12/12/hocevar-set-for-daytona-indianapolis-o-reilly-series-drives-with-jr-motorsports&lt;br/&gt;&lt;a href="https://x.com/RACERHQ/status/2131909931943215283"&gt;View on X&lt;/a&gt;</description>
+      <description>Carson Hocevar will be among a cast of drivers to share time in the No. 9 Chevrolet for JR Motorsports in the NASCAR O'Reilly Auto Parts Series next season.</description>
     </item>
     <item>
       <title>@TobyChristie: NASCAR was once the unquestionable leader in merch sales. It’s time to up the game.</title>
@@ -62,7 +60,7 @@ https://www.the-express.com/sport/motorsport/221397/dale-earnhardt-jr-nascar-cha
       <pubDate>Sat, 12 Dec 2026 23:25:42 GMT</pubDate>
       <dc:creator>@TobyChristie</dc:creator>
       <category>NASCAR news</category>
-      <description>NASCAR was once the unquestionable leader in merch sales. It’s time to up the game.&lt;br/&gt;&lt;a href="https://x.com/TobyChristie/status/2131893286755307991"&gt;View on X&lt;/a&gt;</description>
+      <description>NASCAR was once the unquestionable leader in merch sales. It’s time to up the game.</description>
     </item>
     <item>
       <title>@megasigler: 12 races, same Rush colors 👀🏁 Pictured: Noah Gragson's 2026 Donruss Purple /99 — Rush…</title>
@@ -71,7 +69,7 @@ https://www.the-express.com/sport/motorsport/221397/dale-earnhardt-jr-nascar-cha
       <pubDate>Sat, 12 Dec 2026 23:04:27 GMT</pubDate>
       <dc:creator>@megasigler</dc:creator>
       <category>NASCAR news</category>
-      <description>12 races, same Rush colors 👀🏁&lt;br/&gt;&lt;br/&gt;Pictured: Noah Gragson's 2026 Donruss Purple /99 — Rush Truck Centers across the chest.&lt;br/&gt;&lt;br/&gt;Rush returns as primary sponsor on his No. 4 Ford for 12 Cup races in 2027, starting with the Feb. 21 Daytona 500, including the Coca-Cola 600 on May 30 and&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZX8XMBW4AAWPS-.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/megasigler/status/2131887937772019950"&gt;View on X&lt;/a&gt;</description>
+      <description>12 races, same Rush colors 👀🏁&lt;br/&gt;&lt;br/&gt;Pictured: Noah Gragson's 2026 Donruss Purple /99 — Rush Truck Centers across the chest.&lt;br/&gt;&lt;br/&gt;Rush returns as primary sponsor on his No. 4 Ford for 12 Cup races in 2027, starting with the Feb. 21 Daytona 500, including the Coca-Cola 600 on May 30 and&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZX8XMBW4AAWPS-.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@NASCAR: Two amazing saves by @JimmieJohnson and @StenhouseJr! 🤯</title>
@@ -80,7 +78,7 @@ https://www.the-express.com/sport/motorsport/221397/dale-earnhardt-jr-nascar-cha
       <pubDate>Sat, 12 Dec 2026 19:00:13 GMT</pubDate>
       <dc:creator>@NASCAR</dc:creator>
       <category>NASCAR news</category>
-      <description>Two amazing saves by @JimmieJohnson and @StenhouseJr! 🤯&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZXE4eWXoAAJm4V.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/NASCAR/status/2131826476089561546"&gt;View on X&lt;/a&gt;</description>
+      <description>Two amazing saves by @JimmieJohnson and @StenhouseJr! 🤯&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZXE4eWXoAAJm4V.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@NASCARHall: Our sport. Our house. Our heroes. Today, the NASCAR Hall of Fame in partnership with…</title>
@@ -89,7 +87,7 @@ https://www.the-express.com/sport/motorsport/221397/dale-earnhardt-jr-nascar-cha
       <pubDate>Sat, 12 Dec 2026 18:56:39 GMT</pubDate>
       <dc:creator>@NASCARHall</dc:creator>
       <category>Ty Gibbs / Chase Briscoe</category>
-      <description>Our sport. Our house. Our heroes.&lt;br/&gt;&lt;br/&gt;Today, the NASCAR Hall of Fame in partnership with @toyotaracingusa presented a check to @vetbridgehome, with this year’s effort led by NASCAR driver @tygibbs.&lt;br/&gt;&lt;br/&gt;Through its network of community partners, Veterans Bridge Home connects Veterans and their families to the resources and support they need to thrive, from navigating employment opportunities to building social connections and establishing roots in their communities.&lt;br/&gt;&lt;br/&gt;We’re proud to support an organization that continues to serve those who have served us. Thank you to everyone who helped make this possible!&lt;br/&gt;&lt;br/&gt;As always, the NASCAR Hall of Fame offers a military ticket discount, available at the Box Office.&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131825439463124994/img/IPsIacqeO4vj6SjT.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/NASCARHall/status/2131825575291429217"&gt;View on X&lt;/a&gt;</description>
+      <description>Our sport. Our house. Our heroes.&lt;br/&gt;&lt;br/&gt;Today, the NASCAR Hall of Fame in partnership with @toyotaracingusa presented a check to @vetbridgehome, with this year’s effort led by NASCAR driver @tygibbs.&lt;br/&gt;&lt;br/&gt;Through its network of community partners, Veterans Bridge Home connects Veterans and their families to the resources and support they need to thrive, from navigating employment opportunities to building social connections and establishing roots in their communities.&lt;br/&gt;&lt;br/&gt;We’re proud to support an organization that continues to serve those who have served us. Thank you to everyone who helped make this possible!&lt;br/&gt;&lt;br/&gt;As always, the NASCAR Hall of Fame offers a military ticket discount, available at the Box Office.&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131825439463124994/img/IPsIacqeO4vj6SjT.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@sportsracing_: Chase Briscoe explains why Earnhardt Jr. partnership name puts Briscoe first Chase Briscoe has explained why his new Sprint Car team with Da</title>
@@ -100,8 +98,7 @@ https://www.the-express.com/sport/motorsport/221397/dale-earnhardt-jr-nascar-cha
       <category>NASCAR news</category>
       <description>Chase Briscoe explains why Earnhardt Jr. partnership name puts Briscoe first
 
-Chase Briscoe has explained why his new Sprint Car team with Dale Earnhardt Jr. is called Briscoe Earnhardt Racing rather than the reverse. The Joe Gibbs Racing driver, who com
-https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership-name-puts-briscoe-first/&lt;br/&gt;&lt;a href="https://x.com/sportsracing_/status/2131790357952110613"&gt;View on X&lt;/a&gt;</description>
+Chase Briscoe has explained why his new Sprint Car team with Dale Earnhardt Jr. is called Briscoe Earnhardt Racing rather than the reverse. The Joe Gibbs Racing driver, who com</description>
     </item>
     <item>
       <title>@JoeGibbsRacing: Turning up the heat all season long. 🔥 Which 20 scheme was your favorite this season?</title>
@@ -110,7 +107,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Sat, 12 Dec 2026 16:01:19 GMT</pubDate>
       <dc:creator>@JoeGibbsRacing</dc:creator>
       <category>NASCAR news</category>
-      <description>Turning up the heat all season long. 🔥 Which 20 scheme was your favorite this season?&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZWb66SXQAALq-K.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZWb7KpXAAIlsOv.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZWb7bhXYAA-TlA.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZWb7r0XoAA5hXm.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/JoeGibbsRacing/status/2131781451913810420"&gt;View on X&lt;/a&gt;</description>
+      <description>Turning up the heat all season long. 🔥 Which 20 scheme was your favorite this season?&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZWb66SXQAALq-K.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZWb7KpXAAIlsOv.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZWb7bhXYAA-TlA.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZWb7r0XoAA5hXm.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@WingedNation: Caught up with @chasebriscoe to talk @BERacing_5_8 / @HighLimitRacing at PRI. Thank You…</title>
@@ -119,7 +116,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Sat, 12 Dec 2026 13:46:14 GMT</pubDate>
       <dc:creator>@WingedNation</dc:creator>
       <category>Ty Gibbs / Chase Briscoe</category>
-      <description>Caught up with @chasebriscoe to talk @BERacing_5_8 / @HighLimitRacing at PRI.&lt;br/&gt;&lt;br/&gt;Thank You @REradioz and @Wix&lt;br/&gt;&lt;br/&gt;https://youtu.be/Zl8Fdxm_ZZE?is=DYrhnqPp_pd-Dihh&lt;br/&gt;&lt;br/&gt;@StevePostman68&lt;br/&gt;@ErinEvernham&lt;br/&gt;@AshleyStremme&lt;br/&gt;@MRNRadio&lt;br/&gt;&lt;a href="https://x.com/WingedNation/status/2131747457860092204"&gt;View on X&lt;/a&gt;</description>
+      <description>Caught up with @chasebriscoe to talk @BERacing_5_8 / @HighLimitRacing at PRI.&lt;br/&gt;&lt;br/&gt;Thank You @REradioz and @Wix</description>
     </item>
     <item>
       <title>@NASCARatSK: Dale Earnhardt Jr. and Chase Briscoe Launch New Racing Team for 2027 #nascar #racing #motorsports</title>
@@ -130,7 +127,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <category>NASCAR news</category>
       <description>Dale Earnhardt Jr. and Chase Briscoe Launch New Racing Team for 2027
 
-#nascar #racing #motorsports&lt;br/&gt;&lt;a href="https://x.com/NASCARatSK/status/2131623621525131490"&gt;View on X&lt;/a&gt;</description>
+#nascar #racing #motorsports</description>
     </item>
     <item>
       <title>@RACERHQ: Chevrolet believes fitness has become an essential part of NASCAR's performance, and Josh…</title>
@@ -139,7 +136,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Fri, 11 Dec 2026 23:08:05 GMT</pubDate>
       <dc:creator>@RACERHQ</dc:creator>
       <category>NASCAR news</category>
-      <description>Chevrolet believes fitness has become an essential part of NASCAR's performance, and Josh Wise's program at GM's Charlotte Technical Center is where its drivers train. #racer&lt;br/&gt;&lt;br/&gt;Read the full story by Stephen Kilbey: https://bit.ly/3XDICaT&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZSzi8zaQAAYI9_.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZSzi8wbcAAzBoZ.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZSzi80awAAIcay.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZSzi80b0AA7-bp.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/RACERHQ/status/2131526464331993543"&gt;View on X&lt;/a&gt;</description>
+      <description>Chevrolet believes fitness has become an essential part of NASCAR's performance, and Josh Wise's program at GM's Charlotte Technical Center is where its drivers train. #racer&lt;br/&gt;&lt;br/&gt;Read the full story by Stephen Kilbey:</description>
     </item>
     <item>
       <title>@WyattWRacing: .@chasebriscoe is at @prishow with his sponsor Wix Filters. He spoke about his up and…</title>
@@ -148,7 +145,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Fri, 11 Dec 2026 20:54:05 GMT</pubDate>
       <dc:creator>@WyattWRacing</dc:creator>
       <category>Ty Gibbs / Chase Briscoe</category>
-      <description>.@chasebriscoe is at @prishow with his sponsor Wix Filters. He spoke about his up and down 2026 season and joining forces with @DaleJr in the dirt racing world.&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131492203633508353/img/xezRhIJkm03GJ7rU.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/WyattWRacing/status/2131492741691613539"&gt;View on X&lt;/a&gt;</description>
+      <description>.@chasebriscoe is at @prishow with his sponsor Wix Filters. He spoke about his up and down 2026 season and joining forces with @DaleJr in the dirt racing world.&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131492203633508353/img/xezRhIJkm03GJ7rU.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@bobpockrass: *yes RWR also has a car in NASCAR Canada for D.J. Kennington.</title>
@@ -157,7 +154,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Fri, 11 Dec 2026 20:31:27 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>@Scorton87 @NASCARONFOX *yes RWR also has a car in NASCAR Canada for D.J. Kennington.&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131487043838435663"&gt;View on X&lt;/a&gt;</description>
+      <description>@Scorton87 @NASCARONFOX *yes RWR also has a car in NASCAR Canada for D.J. Kennington.</description>
     </item>
     <item>
       <title>@bobpockrass: Ziegeler Automotive Group renews with Hocevar/Spire for multiple seasons, including as a…</title>
@@ -166,7 +163,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Fri, 11 Dec 2026 20:28:31 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Ziegeler Automotive Group renews with Hocevar/Spire for multiple seasons, including as a primary for eight Cup races in 2027. @NASCARONFOX&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131486309273289060"&gt;View on X&lt;/a&gt;</description>
+      <description>Ziegeler Automotive Group renews with Hocevar/Spire for multiple seasons, including as a primary for eight Cup races in 2027. @NASCARONFOX</description>
     </item>
     <item>
       <title>@DustinAlbino: Zeigler Automotive Group will sponsor Carson Hocevar in eight races during the 2027…</title>
@@ -175,7 +172,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Fri, 11 Dec 2026 20:10:44 GMT</pubDate>
       <dc:creator>@DustinAlbino</dc:creator>
       <category>NASCAR news</category>
-      <description>Zeigler Automotive Group will sponsor Carson Hocevar in eight races during the 2027 season.&lt;br/&gt;&lt;a href="https://x.com/DustinAlbino/status/2131481832772272190"&gt;View on X&lt;/a&gt;</description>
+      <description>Zeigler Automotive Group will sponsor Carson Hocevar in eight races during the 2027 season.</description>
     </item>
     <item>
       <title>@bobpockrass: Rick Ware Racing has a Cup team, O'Reilly team, NHRA team, modified team, late model…</title>
@@ -184,7 +181,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Fri, 11 Dec 2026 19:06:21 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Rick Ware Racing has a Cup team, O'Reilly team, NHRA team, modified team, late model stock team and now a motorcycle stadium dirt racing team and finalizing plans for a USAC Silver Crown team. ... So the question is why not just focus on Cup? And why keep racing Cup? @NASCARONFOX&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131464605742313472/img/IYqyMCBNfJMMbA3G.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131465629366669557"&gt;View on X&lt;/a&gt;</description>
+      <description>Rick Ware Racing has a Cup team, O'Reilly team, NHRA team, modified team, late model stock team and now a motorcycle stadium dirt racing team and finalizing plans for a USAC Silver Crown team. ... So the question is why not just focus on Cup? And why keep racing Cup? @NASCARONFOX&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131464605742313472/img/IYqyMCBNfJMMbA3G.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@bobpockrass: Chase Briscoe on Dale Earnhardt Jr. investing in Briscoe's sprint-car team and I wondered…</title>
@@ -193,7 +190,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Fri, 11 Dec 2026 18:58:32 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Chase Briscoe on Dale Earnhardt Jr. investing in Briscoe's sprint-car team and I wondered ... why did they called it Briscoe Earnhardt Racing and not Earnhardt Briscoe Racing? @NASCARONFOX&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131463012175245312/img/fhGY6fQI5Jto8vzL.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131463664095871449"&gt;View on X&lt;/a&gt;</description>
+      <description>Chase Briscoe on Dale Earnhardt Jr. investing in Briscoe's sprint-car team and I wondered ... why did they called it Briscoe Earnhardt Racing and not Earnhardt Briscoe Racing? @NASCARONFOX&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131463012175245312/img/fhGY6fQI5Jto8vzL.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@bobpockrass: Stopped by the Ganassi shop Wednesday … Some of the Ganassi garage sale items expected to…</title>
@@ -202,7 +199,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Fri, 11 Dec 2026 15:26:18 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Stopped by the Ganassi shop Wednesday … Some of the Ganassi garage sale items expected to be on sale tomorrow:&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZRKUs8WYAAs7ES.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZRKUtTXcAADAjb.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131410250263924834"&gt;View on X&lt;/a&gt;</description>
+      <description>Stopped by the Ganassi shop Wednesday … Some of the Ganassi garage sale items expected to be on sale tomorrow:&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZRKUs8WYAAs7ES.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZRKUtTXcAADAjb.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@SRWRadio: Click below to check out @TyGibbs' 2026 #SeasonInReview</title>
@@ -211,7 +208,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Fri, 11 Dec 2026 00:26:26 GMT</pubDate>
       <dc:creator>@SRWRadio</dc:creator>
       <category>Ty Gibbs / Chase Briscoe</category>
-      <description>Click below to check out @TyGibbs' 2026 #SeasonInReview https://www.nascar.com/news-media/2026/12/02/ty-gibbs-2026-season-in-review/&lt;br/&gt;&lt;a href="https://x.com/SRWRadio/status/2131183795198120079"&gt;View on X&lt;/a&gt;</description>
+      <description>Click below to check out @TyGibbs' 2026 #SeasonInReview</description>
     </item>
     <item>
       <title>@bobpockrass: For context, here is the audio of Steve O'Donnell answering the question on what he told…</title>
@@ -220,7 +217,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Fri, 11 Dec 2026 00:19:46 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>For context, here is the audio of Steve O'Donnell answering the question on what he told the drivers about not bashing the move to higher horsepower if they don't like it ... @NASCARONFOX&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131181569029066752/img/D_wnJM2RnljXJAAX.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131182117295960442"&gt;View on X&lt;/a&gt;</description>
+      <description>For context, here is the audio of Steve O'Donnell answering the question on what he told the drivers about not bashing the move to higher horsepower if they don't like it ... @NASCARONFOX&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131181569029066752/img/D_wnJM2RnljXJAAX.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@RACERHQ: “FIA WMSC has granted a proposal raised by ACCUS to permit a long-term waiver which will…</title>
@@ -229,7 +226,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Thu, 10 Dec 2026 23:42:04 GMT</pubDate>
       <dc:creator>@RACERHQ</dc:creator>
       <category>NASCAR news</category>
-      <description>“FIA WMSC has granted a proposal raised by ACCUS to permit a long-term waiver which will allow NASCAR and INDYCAR to stage races outside of North America.&lt;br/&gt;&lt;br/&gt;For the next decade NASCAR and INDYCAR can each arrange three competitions per season outside of North America”&lt;br/&gt;&lt;a href="https://x.com/RACERHQ/status/2131172627431686583"&gt;View on X&lt;/a&gt;</description>
+      <description>“FIA WMSC has granted a proposal raised by ACCUS to permit a long-term waiver which will allow NASCAR and INDYCAR to stage races outside of North America.&lt;br/&gt;&lt;br/&gt;For the next decade NASCAR and INDYCAR can each arrange three competitions per season outside of North America”</description>
     </item>
     <item>
       <title>@DustinAlbino: Travis Mack will join Haas Factory Team to crew chief Cole Custer in 2027.</title>
@@ -238,7 +235,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Thu, 10 Dec 2026 20:39:46 GMT</pubDate>
       <dc:creator>@DustinAlbino</dc:creator>
       <category>NASCAR news</category>
-      <description>Travis Mack will join Haas Factory Team to crew chief Cole Custer in 2027.&lt;br/&gt;&lt;a href="https://x.com/DustinAlbino/status/2131126749161267433"&gt;View on X&lt;/a&gt;</description>
+      <description>Travis Mack will join Haas Factory Team to crew chief Cole Custer in 2027.</description>
     </item>
     <item>
       <title>@KellyCrandall: Travis Mack replaces Aaron Kramer, who had been in the role the last two seasons:</title>
@@ -247,7 +244,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Thu, 10 Dec 2026 20:33:23 GMT</pubDate>
       <dc:creator>@KellyCrandall</dc:creator>
       <category>NASCAR news</category>
-      <description>Travis Mack replaces Aaron Kramer, who had been in the role the last two seasons:&lt;br/&gt;&lt;a href="https://x.com/KellyCrandall/status/2131125143330050279"&gt;View on X&lt;/a&gt;</description>
+      <description>Travis Mack replaces Aaron Kramer, who had been in the role the last two seasons:</description>
     </item>
     <item>
       <title>@bobpockrass: Travis Mack to crew chief Cole Custer.</title>
@@ -256,7 +253,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Thu, 10 Dec 2026 20:32:56 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Travis Mack to crew chief Cole Custer.&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131125029974990994"&gt;View on X&lt;/a&gt;</description>
+      <description>Travis Mack to crew chief Cole Custer.</description>
     </item>
     <item>
       <title>@bobpockrass: Caught up with Erik Jones at the PRI show and we talked about the plans to increase…</title>
@@ -265,7 +262,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Thu, 10 Dec 2026 17:28:31 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Caught up with Erik Jones at the PRI show and we talked about the plans to increase horsepower during the 2027 season, what he thought during the discussion with drivers in November and his outlook on how it impacts Legacy: @NASCARONFOX&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131077836081381377/img/k9m_EwE9CAn_o8TT.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131078619644502449"&gt;View on X&lt;/a&gt;</description>
+      <description>Caught up with Erik Jones at the PRI show and we talked about the plans to increase horsepower during the 2027 season, what he thought during the discussion with drivers in November and his outlook on how it impacts Legacy: @NASCARONFOX&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2131077836081381377/img/k9m_EwE9CAn_o8TT.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@bobpockrass: From NASCAR spokesman on the potential of fines to drivers if they bash NASCAR moves that…</title>
@@ -274,7 +271,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Thu, 10 Dec 2026 16:06:07 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>From NASCAR spokesman on the potential of fines to drivers if they bash NASCAR moves that many of them lobbied NASCAR to do ...&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131057886239347193"&gt;View on X&lt;/a&gt;</description>
+      <description>From NASCAR spokesman on the potential of fines to drivers if they bash NASCAR moves that many of them lobbied NASCAR to do ...</description>
     </item>
     <item>
       <title>@bobpockrass: It is my understanding that there was no on-track activity at North Wilkesboro yesterday…</title>
@@ -283,7 +280,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Thu, 10 Dec 2026 14:40:51 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>It is my understanding that there was no on-track activity at North Wilkesboro yesterday so this was not for anything that occurred on track.&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131036427219526047"&gt;View on X&lt;/a&gt;</description>
+      <description>It is my understanding that there was no on-track activity at North Wilkesboro yesterday so this was not for anything that occurred on track.</description>
     </item>
     <item>
       <title>@bobpockrass: Toni Breidinger will drive in select truck races in the Freedom Racing Enterprises No. 67…</title>
@@ -292,7 +289,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Thu, 10 Dec 2026 14:28:17 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Toni Breidinger will drive in select truck races in the Freedom Racing Enterprises No. 67 truck in 2027. @NASCARONFOX&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131033263242117378"&gt;View on X&lt;/a&gt;</description>
+      <description>Toni Breidinger will drive in select truck races in the Freedom Racing Enterprises No. 67 truck in 2027. @NASCARONFOX</description>
     </item>
     <item>
       <title>@JoeGibbsRacing: Which No. 19 schemes from the season hooked your attention?</title>
@@ -301,7 +298,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Thu, 10 Dec 2026 14:05:36 GMT</pubDate>
       <dc:creator>@JoeGibbsRacing</dc:creator>
       <category>NASCAR news</category>
-      <description>Which No. 19 schemes from the season hooked your attention?&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZLuRG4XgAA1JAB.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZLuRG6WAAAMYmy.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZLuRG1XoAATERw.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/JoeGibbsRacing/status/2131027557067968557"&gt;View on X&lt;/a&gt;</description>
+      <description>Which No. 19 schemes from the season hooked your attention?&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZLuRG4XgAA1JAB.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZLuRG6WAAAMYmy.jpg" alt=""/&gt;&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZLuRG1XoAATERw.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@bobpockrass: Also a funny note when he talked about the Hell Yeah campaign not being for everyone…</title>
@@ -310,7 +307,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Thu, 10 Dec 2026 13:53:53 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Also a funny note when he talked about the Hell Yeah campaign not being for everyone:&lt;br/&gt;&lt;br/&gt;O’Donnell said he did get a call from Roger Penske about the swear jar campaign&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131024606303514789"&gt;View on X&lt;/a&gt;</description>
+      <description>Also a funny note when he talked about the Hell Yeah campaign not being for everyone:&lt;br/&gt;&lt;br/&gt;O’Donnell said he did get a call from Roger Penske about the swear jar campaign</description>
     </item>
     <item>
       <title>@bobpockrass: Also from O’Donnell: -25,000 tickets sold for Rolex 24 in two days after Verstappen…</title>
@@ -319,7 +316,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Thu, 10 Dec 2026 13:52:20 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Also from O’Donnell:&lt;br/&gt;-25,000 tickets sold for Rolex 24 in two days after Verstappen announcement&lt;br/&gt;-Doesn’t anticipate any changes to NASCAR points system for 2027.&lt;br/&gt;-The truck series, with new body coming (I think by 2030), could be the entry point for the next new manufacturer.&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131024215776088136"&gt;View on X&lt;/a&gt;</description>
+      <description>Also from O’Donnell:&lt;br/&gt;-25,000 tickets sold for Rolex 24 in two days after Verstappen announcement&lt;br/&gt;-Doesn’t anticipate any changes to NASCAR points system for 2027.&lt;br/&gt;-The truck series, with new body coming (I think by 2030), could be the entry point for the next new manufacturer.</description>
     </item>
     <item>
       <title>@bobpockrass: In talking horsepower at all tracks, O’Donnell indicated new engine package sometime…</title>
@@ -328,7 +325,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Thu, 10 Dec 2026 13:26:03 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>In talking horsepower at all tracks, O’Donnell indicated new engine package sometime 2030-32 where they could look at other elements to increase horsepower. He also indicated NASCAR may fine drivers for comments that bash the implementation of increased horsepower for this year.&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131017601044070568"&gt;View on X&lt;/a&gt;</description>
+      <description>In talking horsepower at all tracks, O’Donnell indicated new engine package sometime 2030-32 where they could look at other elements to increase horsepower. He also indicated NASCAR may fine drivers for comments that bash the implementation of increased horsepower for this year.</description>
     </item>
     <item>
       <title>@bobpockrass: I’m in Indy for some events … at PRI (Performance Racing Industry) show, Steve O’Donnell…</title>
@@ -337,7 +334,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Thu, 10 Dec 2026 13:08:40 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>I’m in Indy for some events … at PRI (Performance Racing Industry) show, Steve O’Donnell speaks at opening breakfast. He talked about coming to this event over last few decades. He mentioned the importance of drivers/those at track making a difference amid all the engineering.&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZLhO9pWQAANXcd.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2131013228691862011"&gt;View on X&lt;/a&gt;</description>
+      <description>I’m in Indy for some events … at PRI (Performance Racing Industry) show, Steve O’Donnell speaks at opening breakfast. He talked about coming to this event over last few decades. He mentioned the importance of drivers/those at track making a difference amid all the engineering.&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZLhO9pWQAANXcd.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@RACERHQ: Chase Briscoe &amp; Dale Jr. bought a race team. They will compete in the High Limit Racing…</title>
@@ -346,7 +343,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Wed, 09 Dec 2026 21:12:51 GMT</pubDate>
       <dc:creator>@RACERHQ</dc:creator>
       <category>Ty Gibbs / Chase Briscoe</category>
-      <description>Chase Briscoe &amp;amp; Dale Jr. bought a race team. They will compete in the High Limit Racing Series starting in March.&lt;br/&gt;&lt;a href="https://x.com/RACERHQ/status/2130772690130919928"&gt;View on X&lt;/a&gt;</description>
+      <description>Chase Briscoe &amp;amp; Dale Jr. bought a race team. They will compete in the High Limit Racing Series starting in March.</description>
     </item>
     <item>
       <title>@chasebriscoe: Pumped to have my buddy @DaleJr come on board and start @BERacing_5_8 where we will have…</title>
@@ -355,7 +352,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Wed, 09 Dec 2026 20:16:56 GMT</pubDate>
       <dc:creator>@chasebriscoe</dc:creator>
       <category>Ty Gibbs / Chase Briscoe</category>
-      <description>Pumped to have my buddy @DaleJr come on board and start @BERacing_5_8 where we will have two full time cars with @HighLimitRacing!&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZH5gqmXgAAQcxL.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/chasebriscoe/status/2130758616068305210"&gt;View on X&lt;/a&gt;</description>
+      <description>Pumped to have my buddy @DaleJr come on board and start @BERacing_5_8 where we will have two full time cars with @HighLimitRacing!&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZH5gqmXgAAQcxL.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@KellyCrandall: Dale Earnhardt Jr. has joined the ownership group with Chase Briscoe in High Limit…</title>
@@ -364,7 +361,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Wed, 09 Dec 2026 20:03:56 GMT</pubDate>
       <dc:creator>@KellyCrandall</dc:creator>
       <category>Ty Gibbs / Chase Briscoe</category>
-      <description>Dale Earnhardt Jr. has joined the ownership group with Chase Briscoe in High Limit Racing. It’ll be Briscoe Earnhardt Racing and field two full-time entries with Brent Marks in the Earnhardt stylized 8 and and Kasey Jedrzejek in the Briscoe family 5.&lt;br/&gt;&lt;a href="https://x.com/KellyCrandall/status/2130755343437226128"&gt;View on X&lt;/a&gt;</description>
+      <description>Dale Earnhardt Jr. has joined the ownership group with Chase Briscoe in High Limit Racing. It’ll be Briscoe Earnhardt Racing and field two full-time entries with Brent Marks in the Earnhardt stylized 8 and and Kasey Jedrzejek in the Briscoe family 5.</description>
     </item>
     <item>
       <title>@bobpockrass: Dale Earnhardt Jr. has bought into Chase Briscoe's sprint car team to form Briscoe…</title>
@@ -373,7 +370,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Wed, 09 Dec 2026 20:01:00 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Dale Earnhardt Jr. has bought into Chase Briscoe's sprint car team to form Briscoe Earnhardt Racing. They also acquired CJB Motorsports franchise. Brent Marks will drive No. 8 car featuring Dale’s stylized No. 8; Kasey Jedrzejek in the Briscoe family’s traditional No. 5.&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130754606431121746"&gt;View on X&lt;/a&gt;</description>
+      <description>Dale Earnhardt Jr. has bought into Chase Briscoe's sprint car team to form Briscoe Earnhardt Racing. They also acquired CJB Motorsports franchise. Brent Marks will drive No. 8 car featuring Dale’s stylized No. 8; Kasey Jedrzejek in the Briscoe family’s traditional No. 5.</description>
     </item>
     <item>
       <title>@bobpockrass: Obviously the NASCAR program still a go while not continuing programs outside North…</title>
@@ -382,7 +379,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Wed, 09 Dec 2026 19:45:14 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>@jeffkirkby Obviously the NASCAR program still a go while not continuing programs outside North America. They feel they need NASCAR right now -- and my guess is their dealers feel a strong need. Dodge CEO told me there is enough revenue for the NASCAR program: https://www.foxsports.com/stories/nascar/inside-garage-why-dodge-needs-do-things-differently-nascar&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130750640074772851"&gt;View on X&lt;/a&gt;</description>
+      <description>@jeffkirkby Obviously the NASCAR program still a go while not continuing programs outside North America. They feel they need NASCAR right now -- and my guess is their dealers feel a strong need. Dodge CEO told me there is enough revenue for the NASCAR program:</description>
     </item>
     <item>
       <title>@bobpockrass: Former RCR car chief Ryan Chism to crew chief Corey Day (No. 17) in OReilly Series in…</title>
@@ -391,7 +388,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Wed, 09 Dec 2026 19:01:39 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Former RCR car chief Ryan Chism to crew chief Corey Day (No. 17) in OReilly Series in 2027. Greg Ives will crew chief a part-time car in the series (No. 25) that will be driven in select races by Larson, Byron , Elliott and Zilisch. Bowman won’t run any OReilly races in 2027.&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130739670950756584"&gt;View on X&lt;/a&gt;</description>
+      <description>Former RCR car chief Ryan Chism to crew chief Corey Day (No. 17) in OReilly Series in 2027. Greg Ives will crew chief a part-time car in the series (No. 25) that will be driven in select races by Larson, Byron , Elliott and Zilisch. Bowman won’t run any OReilly races in 2027.</description>
     </item>
     <item>
       <title>@bobpockrass: Kaulig Racing confirms Justin Haley, Butterbean Queen and Corey LaJoie will return to its…</title>
@@ -400,7 +397,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Wed, 09 Dec 2026 16:06:19 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Kaulig Racing confirms Justin Haley, Butterbean Queen and Corey LaJoie will return to its truck lineup in 2027. Then is the winner of the Drive for the Seat and would expect some sort of all-star truck to continue. @NASCARONFOX&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130695545861570802"&gt;View on X&lt;/a&gt;</description>
+      <description>Kaulig Racing confirms Justin Haley, Butterbean Queen and Corey LaJoie will return to its truck lineup in 2027. Then is the winner of the Drive for the Seat and would expect some sort of all-star truck to continue. @NASCARONFOX</description>
     </item>
     <item>
       <title>@bobpockrass: How many races will Broc Feeney drive in the RFK Racing No. 99 this year? He thinks…</title>
@@ -409,7 +406,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Wed, 09 Dec 2026 13:30:01 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>How many races will Broc Feeney drive in the RFK Racing No. 99 this year? He thinks 12-14. Even though he could do more if he raced Cup on every free weekend where Supercars isn't racing, that probably isn't feasible. His schedule thoughts and if he'll get a test: @NASCARONFOX&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130633003395170304/img/NTHxuig9b8-f1-xA.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130656211578077288"&gt;View on X&lt;/a&gt;</description>
+      <description>How many races will Broc Feeney drive in the RFK Racing No. 99 this year? He thinks 12-14. Even though he could do more if he raced Cup on every free weekend where Supercars isn't racing, that probably isn't feasible. His schedule thoughts and if he'll get a test: @NASCARONFOX&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130633003395170304/img/NTHxuig9b8-f1-xA.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@bobpockrass: Reigning Supercars champ Broc Feeney spoke yesterday about getting to RFK and how pumped…</title>
@@ -418,7 +415,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Wed, 09 Dec 2026 13:09:00 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Reigning Supercars champ Broc Feeney spoke yesterday about getting to RFK and how pumped he is to have a partial Cup ride in 2027 and full-time ride in 2028. @NASCARONFOX&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130632342372864000/img/DjYzC3hMM9c1vIJ9.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130650922997182488"&gt;View on X&lt;/a&gt;</description>
+      <description>Reigning Supercars champ Broc Feeney spoke yesterday about getting to RFK and how pumped he is to have a partial Cup ride in 2027 and full-time ride in 2028. @NASCARONFOX&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130632342372864000/img/DjYzC3hMM9c1vIJ9.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@bobpockrass: Jeff Curtis named crew chief for Austin Dillon.</title>
@@ -427,7 +424,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Wed, 09 Dec 2026 13:01:21 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Jeff Curtis named crew chief for Austin Dillon.&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130648997840736359"&gt;View on X&lt;/a&gt;</description>
+      <description>Jeff Curtis named crew chief for Austin Dillon.</description>
     </item>
     <item>
       <title>@bobpockrass: Broc Feeney said he likely will do 12-14 races next year and once it gets late in the…</title>
@@ -436,7 +433,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Tue, 08 Dec 2026 19:42:01 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Broc Feeney said he likely will do 12-14 races next year and once it gets late in the Supercars season, he will focus on Supercars.&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130387442481918428"&gt;View on X&lt;/a&gt;</description>
+      <description>Broc Feeney said he likely will do 12-14 races next year and once it gets late in the Supercars season, he will focus on Supercars.</description>
     </item>
     <item>
       <title>@bobpockrass: RFK says the No. 99 Cup car will run full time and additional driver(s) to be announced…</title>
@@ -445,7 +442,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Tue, 08 Dec 2026 18:50:00 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>RFK says the No. 99 Cup car will run full time and additional driver(s) to be announced for 2027. @NASCAROFNOX&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130374350541140472"&gt;View on X&lt;/a&gt;</description>
+      <description>RFK says the No. 99 Cup car will run full time and additional driver(s) to be announced for 2027. @NASCAROFNOX</description>
     </item>
     <item>
       <title>@bobpockrass: The USAF Thunderbirds will do flyovers for both the Daytona 500 and the Indy 500.</title>
@@ -454,7 +451,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Tue, 08 Dec 2026 18:03:13 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>The USAF Thunderbirds will do flyovers for both the Daytona 500 and the Indy 500.&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130362578027118868"&gt;View on X&lt;/a&gt;</description>
+      <description>The USAF Thunderbirds will do flyovers for both the Daytona 500 and the Indy 500.</description>
     </item>
     <item>
       <title>@bobpockrass: NASCAR Silly Season Tracker: Broc Feeney Joins RFK For Partial 2027 Schedule</title>
@@ -463,7 +460,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Tue, 08 Dec 2026 17:49:12 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>NASCAR Silly Season Tracker: Broc Feeney Joins RFK For Partial 2027 Schedule https://www.foxsports.com/stories/nascar/nascar-silly-season-tracker-2026-2027&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130359050391212495"&gt;View on X&lt;/a&gt;</description>
+      <description>NASCAR Silly Season Tracker: Broc Feeney Joins RFK For Partial 2027 Schedule</description>
     </item>
     <item>
       <title>@bobpockrass: Would expect a rebrand for RFK at some point (might need to wait until the Keselowski…</title>
@@ -472,7 +469,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Tue, 08 Dec 2026 13:12:21 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Would expect a rebrand for RFK at some point (might need to wait until the Keselowski portion is sold) ... would think it will be back to Roush Fenway but the team has not said what it will do.&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130289377935020423"&gt;View on X&lt;/a&gt;</description>
+      <description>Would expect a rebrand for RFK at some point (might need to wait until the Keselowski portion is sold) ... would think it will be back to Roush Fenway but the team has not said what it will do.</description>
     </item>
     <item>
       <title>@bobpockrass: RFK Racing announces Supercars champion Broc Feeney will run a partial Cup schedule in…</title>
@@ -481,7 +478,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Tue, 08 Dec 2026 13:08:38 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>RFK Racing announces Supercars champion Broc Feeney will run a partial Cup schedule in the No. 99 Cup car in 2027 and a full season in 2028. First 2027 race will be COTA. @NASCARONFOX&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130288443397984472"&gt;View on X&lt;/a&gt;</description>
+      <description>RFK Racing announces Supercars champion Broc Feeney will run a partial Cup schedule in the No. 99 Cup car in 2027 and a full season in 2028. First 2027 race will be COTA. @NASCARONFOX</description>
     </item>
     <item>
       <title>@bobpockrass: From yesterday: Inside The Garage: Why Dodge Needs To Do Things Differently In NASCAR…</title>
@@ -490,7 +487,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Tue, 08 Dec 2026 13:03:40 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>From yesterday: Inside The Garage: Why Dodge Needs To Do Things Differently In NASCAR @NASCARONFOX https://www.foxsports.com/stories/nascar/inside-garage-why-dodge-needs-do-things-differently-nascar&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130287194908807554"&gt;View on X&lt;/a&gt;</description>
+      <description>From yesterday: Inside The Garage: Why Dodge Needs To Do Things Differently In NASCAR @NASCARONFOX</description>
     </item>
     <item>
       <title>@RACERHQ: Ty Gibbs wheelin' a Supercar at Sandown. 👀 🎥 YT/BlendLineTV</title>
@@ -499,7 +496,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Tue, 08 Dec 2026 03:04:18 GMT</pubDate>
       <dc:creator>@RACERHQ</dc:creator>
       <category>Ty Gibbs / Chase Briscoe</category>
-      <description>Ty Gibbs wheelin' a Supercar at Sandown. 👀&lt;br/&gt;&lt;br/&gt; 🎥 YT/BlendLineTV&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130135818102562818/img/1rglKqtQcyeU8uYA.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/RACERHQ/status/2130136359260098766"&gt;View on X&lt;/a&gt;</description>
+      <description>Ty Gibbs wheelin' a Supercar at Sandown. 👀&lt;br/&gt;&lt;br/&gt; 🎥 YT/BlendLineTV&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2130135818102562818/img/1rglKqtQcyeU8uYA.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@bobpockrass: From earlier: Inside The Garage: Why Dodge Needs To Do Things Differently In NASCAR…</title>
@@ -508,7 +505,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Tue, 08 Dec 2026 00:39:22 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>From earlier: Inside The Garage: Why Dodge Needs To Do Things Differently In NASCAR @NASCARONFOX https://www.foxsports.com/stories/nascar/inside-garage-why-dodge-needs-do-things-differently-nascar&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130099883201659306"&gt;View on X&lt;/a&gt;</description>
+      <description>From earlier: Inside The Garage: Why Dodge Needs To Do Things Differently In NASCAR @NASCARONFOX</description>
     </item>
     <item>
       <title>@bobpockrass: Robusto-TRD deal ended w/2026 season. TRD: "We are proud of what we accomplished together…</title>
@@ -517,7 +514,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Mon, 07 Dec 2026 18:52:58 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Robusto-TRD deal ended w/2026 season. TRD: "We are proud of what we accomplished together &amp;amp; thank Isabella for being an incredible ambassador for Toyota &amp;amp; its partners for the past several seasons. We will continue to cheer Isabella on as she strives to achieve her racing goals."&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130012709269749892"&gt;View on X&lt;/a&gt;</description>
+      <description>Robusto-TRD deal ended w/2026 season. TRD: "We are proud of what we accomplished together &amp;amp; thank Isabella for being an incredible ambassador for Toyota &amp;amp; its partners for the past several seasons. We will continue to cheer Isabella on as she strives to achieve her racing goals."</description>
     </item>
     <item>
       <title>@bobpockrass: Inside The Garage: Why Dodge Needs To Do Things Differently In NASCAR @NASCARONFOX</title>
@@ -526,7 +523,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Mon, 07 Dec 2026 18:39:53 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Bob Pockrass</category>
-      <description>Inside The Garage: Why Dodge Needs To Do Things Differently In NASCAR @NASCARONFOX https://www.foxsports.com/stories/nascar/inside-garage-why-dodge-needs-do-things-differently-nascar&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2130009419694088298"&gt;View on X&lt;/a&gt;</description>
+      <description>Inside The Garage: Why Dodge Needs To Do Things Differently In NASCAR @NASCARONFOX</description>
     </item>
     <item>
       <title>@JoeGibbsRacing: 🚨 NEWS 🚨 @Acumatica, a leading provider of cloud ERP solutions for small and midsize…</title>
@@ -535,7 +532,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Tue, 01 Dec 2026 17:01:39 GMT</pubDate>
       <dc:creator>@JoeGibbsRacing</dc:creator>
       <category>NASCAR news</category>
-      <description>🚨 NEWS 🚨&lt;br/&gt;&lt;br/&gt;@Acumatica, a leading provider of cloud ERP solutions for small and midsize businesses, and JGR announce a partnership covering three NASCAR Cup Series races during the upcoming 2027 season. Acumatica will serve as the primary for Christopher Bell’s No. 20 Toyota at EchoPark Speedway near Atlanta on Feb. 28 and Denny Hamlin’s No. 11 Toyota at Kansas Speedway on May 9 and Pocono Raceway on June 13.&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HYeAQUNXgAAmaQ1.jpg" alt=""/&gt;&lt;br/&gt;&lt;a href="https://x.com/JoeGibbsRacing/status/2127810369406071265"&gt;View on X&lt;/a&gt;</description>
+      <description>🚨 NEWS 🚨&lt;br/&gt;&lt;br/&gt;@Acumatica, a leading provider of cloud ERP solutions for small and midsize businesses, and JGR announce a partnership covering three NASCAR Cup Series races during the upcoming 2027 season. Acumatica will serve as the primary for Christopher Bell’s No. 20 Toyota at EchoPark Speedway near Atlanta on Feb. 28 and Denny Hamlin’s No. 11 Toyota at Kansas Speedway on May 9 and Pocono Raceway on June 13.&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HYeAQUNXgAAmaQ1.jpg" alt=""/&gt;</description>
     </item>
     <item>
       <title>@bobpockrass: Spire returned $108K JGR check -- what JGR owed Spire for Cheddar Smith to car chief Ty…</title>
@@ -544,7 +541,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Tue, 24 Nov 2026 14:34:23 GMT</pubDate>
       <dc:creator>@bobpockrass</dc:creator>
       <category>Ty Gibbs / Chase Briscoe</category>
-      <description>Spire returned $108K JGR check -- what JGR owed Spire for Cheddar Smith to car chief Ty Gibbs. Spire says it doesn't settle all counterclaim damages, incl atty fees. Key element: JGR's Dave Alpern in his deposition: "JGR would be happy to pay if we receive an invoice from Spire"&lt;br/&gt;&lt;a href="https://x.com/bobpockrass/status/2125236594382688709"&gt;View on X&lt;/a&gt;</description>
+      <description>Spire returned $108K JGR check -- what JGR owed Spire for Cheddar Smith to car chief Ty Gibbs. Spire says it doesn't settle all counterclaim damages, incl atty fees. Key element: JGR's Dave Alpern in his deposition: "JGR would be happy to pay if we receive an invoice from Spire"</description>
     </item>
     <item>
       <title>@RACERHQ: A season that included his first two NASCAR Cup Series wins and a year removed from what…</title>
@@ -553,7 +550,7 @@ https://motorcyclesports.net/chase-briscoe-explains-why-earnhardt-jr-partnership
       <pubDate>Sat, 21 Nov 2026 16:51:05 GMT</pubDate>
       <dc:creator>@RACERHQ</dc:creator>
       <category>Ty Gibbs / Chase Briscoe</category>
-      <description>A season that included his first two NASCAR Cup Series wins and a year removed from what he terms the “awful people” involved on his 2025 program with Joe Gibbs Racing have Ty Gibbs more eager than ever for what comes next. https://racer.com/2026/11/21/after-a-breakthrough-season-ty-gibbs-feels-poised-to-take-another-step-forward&lt;br/&gt;&lt;a href="https://x.com/RACERHQ/status/2124183829594403214"&gt;View on X&lt;/a&gt;</description>
+      <description>A season that included his first two NASCAR Cup Series wins and a year removed from what he terms the “awful people” involved on his 2025 program with Joe Gibbs Racing have Ty Gibbs more eager than ever for what comes next.</description>
     </item>
   </channel>
 </rss>
