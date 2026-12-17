@@ -6,8 +6,17 @@
     <link>https://x.com/search?q=NASCAR</link>
     <description>NASCAR news from X, mostly from NASCAR media members and reporters, plus official series, team and driver accounts. Filtered for Dakboard.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:17:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:38:10 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>@Frontstretch: .@AJDinger will drive in the Clash for @KauligRacing.</title>
+      <link>https://x.com/Frontstretch/status/2133615558876889411</link>
+      <guid isPermaLink="true">https://x.com/Frontstretch/status/2133615558876889411</guid>
+      <pubDate>Thu, 17 Dec 2026 17:29:24 GMT</pubDate>
+      <dc:creator>@Frontstretch</dc:creator>
+      <category>NASCAR news</category>
+      <description>.@AJDinger will drive in the Clash for @KauligRacing.</description>
+    </item>
     <item>
       <title>@TobyChristie: AJ Allmendinger has officially been named the driver of Kaulig Racing/Dodge’s guaranteed entry into the Clash at Daytona.</title>
       <link>https://x.com/TobyChristie/status/2133609399600222268</link>
@@ -645,15 +654,6 @@ Join us on #TMDNASCAR as Steve O'Donnell stops by for a FULL HOUR at 9 am ET on 
       <dc:creator>@nascarcasm</dc:creator>
       <category>NASCAR news</category>
       <description>If Kasey Kahne vs. Brad Keselowski for the 2027 Truck Series championship was on your bingo card, no it wasn't</description>
-    </item>
-    <item>
-      <title>@Jordan_Bianchi: News story on Brad Keselowski likely headed to Front Row Motorsports where he will drive for the team full time in the Truck Series.</title>
-      <link>https://x.com/Jordan_Bianchi/status/2133015879206015438</link>
-      <guid isPermaLink="true">https://x.com/Jordan_Bianchi/status/2133015879206015438</guid>
-      <pubDate>Wed, 16 Dec 2026 01:46:29 GMT</pubDate>
-      <dc:creator>@Jordan_Bianchi</dc:creator>
-      <category>NASCAR news</category>
-      <description>News story on Brad Keselowski likely headed to Front Row Motorsports where he will drive for the team full time in the Truck Series.</description>
     </item>
   </channel>
 </rss>
