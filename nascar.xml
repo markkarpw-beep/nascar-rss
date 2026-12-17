@@ -6,8 +6,17 @@
     <link>https://x.com/search?q=NASCAR</link>
     <description>NASCAR news from X, mostly from NASCAR media members and reporters, plus official series, team and driver accounts. Filtered for Dakboard.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:01:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:17:06 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>@TobyChristie: AJ Allmendinger has officially been named the driver of Kaulig Racing/Dodge’s guaranteed entry into the Clash at Daytona.</title>
+      <link>https://x.com/TobyChristie/status/2133609399600222268</link>
+      <guid isPermaLink="true">https://x.com/TobyChristie/status/2133609399600222268</guid>
+      <pubDate>Thu, 17 Dec 2026 17:04:56 GMT</pubDate>
+      <dc:creator>@TobyChristie</dc:creator>
+      <category>NASCAR news</category>
+      <description>AJ Allmendinger has officially been named the driver of Kaulig Racing/Dodge’s guaranteed entry into the Clash at Daytona.</description>
+    </item>
     <item>
       <title>@nascarcasm: I know that Zane Smith is not sending Carson Hocevar a Christmas card. And yet I can totally see Carson Hocevar snickering as he addresses a Christmas card to Zane Smith. #NASCAR</title>
       <link>https://x.com/nascarcasm/status/2133607774676504894</link>
@@ -645,15 +654,6 @@ Join us on #TMDNASCAR as Steve O'Donnell stops by for a FULL HOUR at 9 am ET on 
       <dc:creator>@Jordan_Bianchi</dc:creator>
       <category>NASCAR news</category>
       <description>News story on Brad Keselowski likely headed to Front Row Motorsports where he will drive for the team full time in the Truck Series.</description>
-    </item>
-    <item>
-      <title>@nascarman_rr: NASCAR FedEx Freight Truck races in the year 2027</title>
-      <link>https://x.com/nascarman_rr/status/2133014348125688009</link>
-      <guid isPermaLink="true">https://x.com/nascarman_rr/status/2133014348125688009</guid>
-      <pubDate>Wed, 16 Dec 2026 01:40:24 GMT</pubDate>
-      <dc:creator>@nascarman_rr</dc:creator>
-      <category>NASCAR news</category>
-      <description>NASCAR FedEx Freight Truck races in the year 2027&lt;br/&gt;&lt;img src="https://pbs.twimg.com/amplify_video_thumb/2133014058538340352/img/HhqdunB0N6HYAATf.jpg"/&gt;</description>
     </item>
   </channel>
 </rss>
