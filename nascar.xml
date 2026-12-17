@@ -6,8 +6,17 @@
     <link>https://x.com/search?q=NASCAR</link>
     <description>NASCAR news from X, mostly from NASCAR media members and reporters, plus official series, team and driver accounts. Filtered for Dakboard.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:01:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:08:50 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>@Frontstretch: .@Alex_Bowman will pilot the No. 55 in the Daytona 500.</title>
+      <link>https://x.com/Frontstretch/status/2133639979712811191</link>
+      <guid isPermaLink="true">https://x.com/Frontstretch/status/2133639979712811191</guid>
+      <pubDate>Thu, 17 Dec 2026 19:06:26 GMT</pubDate>
+      <dc:creator>@Frontstretch</dc:creator>
+      <category>NASCAR news</category>
+      <description>.@Alex_Bowman will pilot the No. 55 in the Daytona 500.</description>
+    </item>
     <item>
       <title>@RACERHQ: Alex Bowman will drive the No. 55 in the Daytona 500.</title>
       <link>https://x.com/RACERHQ/status/2133636518497411113</link>
@@ -649,15 +658,6 @@ No. 7: "Ryan Preece earns his first career win under caution in Daytona's regula
       <description>Memorable Moments of the 2026 NASCAR Season (according to @bobpockrass).
 
 No. 7: "Ryan Preece earns his first career win under caution in Daytona's regular-season finale, clinching a Chase spot at the track where he suffered two major flips."&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZq0iOBXoAAHuWS.jpg"/&gt;</description>
-    </item>
-    <item>
-      <title>@NASCAR: The job description did not include parking. 🤣</title>
-      <link>https://x.com/NASCAR/status/2133215747748864092</link>
-      <guid isPermaLink="true">https://x.com/NASCAR/status/2133215747748864092</guid>
-      <pubDate>Wed, 16 Dec 2026 15:00:42 GMT</pubDate>
-      <dc:creator>@NASCAR</dc:creator>
-      <category>NASCAR news</category>
-      <description>The job description did not include parking. 🤣&lt;br/&gt;&lt;img src="https://pbs.twimg.com/media/HZq0as-WgAE58oR.jpg"/&gt;</description>
     </item>
   </channel>
 </rss>
