@@ -6,8 +6,17 @@
     <link>https://x.com/search?q=NASCAR</link>
     <description>NASCAR news from X, mostly from NASCAR media members and reporters, plus official series, team and driver accounts. Filtered for Dakboard.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:13:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:27:43 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>@RACERHQ: In this exclusive interview from the 7th Annual Race Industry Week, Kyle Larson reflects on his championship season and share insights into NASCAR, sprint car racing and his passion for motorsports.</title>
+      <link>https://x.com/RACERHQ/status/2133629136006762999</link>
+      <guid isPermaLink="true">https://x.com/RACERHQ/status/2133629136006762999</guid>
+      <pubDate>Thu, 17 Dec 2026 18:23:21 GMT</pubDate>
+      <dc:creator>@RACERHQ</dc:creator>
+      <category>NASCAR news</category>
+      <description>In this exclusive interview from the 7th Annual Race Industry Week, Kyle Larson reflects on his championship season and share insights into NASCAR, sprint car racing and his passion for motorsports.</description>
+    </item>
     <item>
       <title>@AlanCavanna: Alex Bowman will drive the 55-car in Daytona. Here’s the scheme.
 
@@ -641,15 +650,6 @@ Join us on #TMDNASCAR as Steve O'Donnell stops by for a FULL HOUR at 9 am ET on 
       <dc:creator>@bobpockrass</dc:creator>
       <category>NASCAR news</category>
       <description>Keselowski most likely in truck full time in 2027 adds big dynamic. Now they need to find a crew chief. Also if FRM wanted, could move Jake Garcia team points to Keselowski so in case qualifying rain at Daytona, Keselowski in on owner points, Garcia in having won a race in 2026.</description>
-    </item>
-    <item>
-      <title>@Jordan_Bianchi: ICYMI: Brad Keselowski is nearing a deal to join Front Row Motorsports for the 2027 season, sources tell @TheAthletic. Keselowski is expected to drive full time for the team in the Truck Series and also a fourth Front Row car in the Dayt…</title>
-      <link>https://x.com/Jordan_Bianchi/status/2133160690051383683</link>
-      <guid isPermaLink="true">https://x.com/Jordan_Bianchi/status/2133160690051383683</guid>
-      <pubDate>Wed, 16 Dec 2026 11:21:55 GMT</pubDate>
-      <dc:creator>@Jordan_Bianchi</dc:creator>
-      <category>NASCAR news</category>
-      <description>ICYMI: Brad Keselowski is nearing a deal to join Front Row Motorsports for the 2027 season, sources tell @TheAthletic. Keselowski is expected to drive full time for the team in the Truck Series and also a fourth Front Row car in the Daytona 500.</description>
     </item>
   </channel>
 </rss>
